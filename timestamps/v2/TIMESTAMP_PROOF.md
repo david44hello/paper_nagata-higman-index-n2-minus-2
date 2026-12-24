@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-24 08:46:21 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `5f1b4416accee1e629a0f269d78e1ef33088d81640d402981e06c13a84c1a96e`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-24 08:46:15 UTC** (signed by DigiCert, serial `0xB1F9C7903F2590869F61CA7A3D7E8715`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-24 08:46 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981420 at 2026-12-24 09:45:19 UTC** (block hash `000000000000000000011110e47416039bd7ca857a4447375bd3fe1df3274b86`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `5f1b4416accee1e629a0f269d78e1ef33088d81640d402981e06c13a84c1a96e`) at **`2026-12-24 08:46:15 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `Goel_Razmyslov_bound_Nagata_Higman_index_v2.pdf.tsr` certifies `Goel_Razmyslov_bound_Nagata_Higman_index_v2.pdf` (SHA-256 `d42e3924393a666909295dbae90328d121c8047f22ec93563fe02e960b1fe54e`) at **`2026-12-24 08:46:15 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `5f1b4416accee1e629a0f269d78e1ef33088d81640d402981e06c13a84c1a96e`) — **Pending Bitcoin confirmation — submitted 2026-12-24 08:46 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `Goel_Razmyslov_bound_Nagata_Higman_index_v2.pdf.ots` certifies `Goel_Razmyslov_bound_Nagata_Higman_index_v2.pdf` (SHA-256 `d42e3924393a666909295dbae90328d121c8047f22ec93563fe02e960b1fe54e`) — **Pending Bitcoin confirmation — submitted 2026-12-24 08:46 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `5f1b4416accee1e629a0f269d78e1ef33088d81640d402981e06c13a84c1a96e`) — **Confirmed in Bitcoin block #981420 at `2026-12-24 09:45:19 UTC`** (block `000000000000000000011110e47416039bd7ca857a4447375bd3fe1df3274b86`).
+- **OpenTimestamps (`.ots`):** `Goel_Razmyslov_bound_Nagata_Higman_index_v2.pdf.ots` certifies `Goel_Razmyslov_bound_Nagata_Higman_index_v2.pdf` (SHA-256 `d42e3924393a666909295dbae90328d121c8047f22ec93563fe02e960b1fe54e`) — **Confirmed in Bitcoin block #981420 at `2026-12-24 09:45:19 UTC`** (block `000000000000000000011110e47416039bd7ca857a4447375bd3fe1df3274b86`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://zenodo.org/records/25593787
