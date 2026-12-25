@@ -1,0 +1,33 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "NagataHigman.F0_Ro22",
+    "NagataHigman.cor_1_1_polyfun",
+    "NagataHigman.lem_3_1_square",
+    "NagataHigman.lem_4_3_selfconj",
+    "NagataHigman.prop_2_1",
+    "NagataHigman.prop_2_1_iff",
+    "NagataHigman.prop_2_1_index",
+    "NagataHigman.rem_2_3_razmyslov",
+    "NagataHigman.lem_3_1",
+    "NagataHigman.thm_A",
+    "NagataHigman.thm_A_algebra",
+    "NagataHigman.lem_4_1",
+    "NagataHigman.lem_4_2",
+    "NagataHigman.rem_4_4_index",
+    "NagataHigman.lem_4_3",
+    "NagataHigman.thm_B",
+    "NagataHigman.thm_B_algebra",
+    "NagataHigman.intro_d6",
+    "NagataHigman.cor_1_1",
+    "NagataHigman.cor_1_1_functions"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

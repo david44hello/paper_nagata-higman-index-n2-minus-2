@@ -1,0 +1,248 @@
+version: v0.4
+project:
+  name: >-
+    Nagata-Higman Index Bound d(n) <= n^2 - 2 for n >= 3 (From Cited Representation-Theoretic
+    and Matrix-Invariant Results)
+  description: >-
+    A minimal Lean 4.35.0 formalization of "Improving Razmyslov's (1974) bound: the
+    Nagata-Higman index is at most n^2 - 2 for n >= 3" (Dave Goel, v2, 14 pp.), proving all
+    main numbered results of the paper — Theorem A (d(n) <= n^2 - 1 for n >= 2), Theorem B
+    (d(n) <= n^2 - 2 for n >= 3 over every field of characteristic zero, hence d(6) <= 34),
+    Corollary 1.1 (matrix-invariant trace generators of degree at most n^2 - 2 for n >= 3, k >= 1),
+    Proposition 2.1 (Formanek's criterion in cycle form), Lemmas 3.1, 4.1, 4.2, and 4.3,
+    Remark 2.3 (Razmyslov's bound d(n) <= n^2), and Remark 4.4 (d(2) = 3), with the forward
+    direction of Remark 2.2 proved internally — with zero custom Lean axioms, zero new
+    mathematical results of this paper assumed, zero native_decide, and zero proof holes in the
+    library or solution. Of the 20 compared statements in lean/RegistryChallenge.lean, 4 take
+    no cited external inputs and 16 take explicit typed inputs encoding three packages of
+    classical published results: YoungSystem (Wedderburn decomposition, Fourier inversion,
+    Young basis with Jucys-Murphy eigenvalues, and sign twist for S_N in characteristic 0),
+    AlternatingSplit (Frobenius' theorem on the A_N-splitting of self-conjugate complex Specht
+    modules), and ProcesiFormanekHyp (Procesi-Formanek matrix-invariant generation inclusion
+    over an algebraically closed field of characteristic 0, used only by Corollary 1.1).
+  authors:
+  - Dave Goel
+  license: Apache-2.0
+  responsible_maintainers:
+  - Dave Goel
+classification:
+  arxiv:
+  - math.RA
+  - math.RT
+  msc2020:
+  - 16R10
+  - 16N40
+  - 20C30
+  - 16R30
+sources:
+- title: "Improving Razmyslov's (1974) bound: the Nagata-Higman index is at most n^2 - 2 for n >= 3"
+  authors:
+  - Dave Goel
+  id: 10.5281/zenodo.25593787
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25593787
+  relationship: formalizes
+  note: >-
+    Preprint, version 2 (concept Zenodo DOI 10.5281/zenodo.23627984; arXiv:2611.26641;
+    Hexagon 2611.00526; permanent record https://mathpreprints.org/MLKYE.OWWFR; repository
+    https://github.com/david44hello/paper_nagata-higman-index-n2-minus-2).
+- title: "The Representation Theory of the Symmetric Groups"
+  authors:
+  - Gordon D. James
+  id: 10.1007/BFb0067708
+  type: book
+  location: https://doi.org/10.1007/BFb0067708
+  relationship: background
+- title: "The Representation Theory of the Symmetric Group"
+  authors:
+  - Gordon D. James
+  - Adalbert Kerber
+  id: 10.1017/CBO9781107340732
+  type: book
+  location: https://doi.org/10.1017/CBO9781107340732
+  relationship: background
+- title: "Representation Theory of the Symmetric Groups: The Okounkov-Vershik Approach, Character Formulas, and Partition Algebras"
+  authors:
+  - Tullio Ceccherini-Silberstein
+  - Fabio Scarabotti
+  - Filippo Tolli
+  id: 10.1017/CBO9780511814532
+  type: book
+  location: https://doi.org/10.1017/CBO9780511814532
+  relationship: background
+- title: "A new approach to representation theory of symmetric groups"
+  authors:
+  - Andrei Okounkov
+  - Anatoly Vershik
+  id: 10.1007/BF02433451
+  type: paper
+  location: https://doi.org/10.1007/BF02433451
+  relationship: background
+- title: "The invariant theory of n x n matrices"
+  authors:
+  - Claudio Procesi
+  id: 10.1016/0001-8708(76)90027-X
+  type: paper
+  location: https://doi.org/10.1016/0001-8708(76)90027-X
+  relationship: background
+- title: "Generating the ring of matrix invariants"
+  authors:
+  - Edward Formanek
+  id: 10.1007/BFb0076314
+  type: paper
+  location: https://doi.org/10.1007/BFb0076314
+  relationship: background
+status:
+  completeness: complete
+  scope: >-
+    Minimal Lean 4.35.0 formalization of all main numbered results of version 2 of the paper
+    (20 compared statements in lean/RegistryChallenge.lean: 4 without cited external inputs,
+    10 conditional on YoungSystem, 4 conditional on YoungSystem + AlternatingSplit, and 2
+    conditional on YoungSystem + AlternatingSplit + ProcesiFormanekHyp; Remark 2.2's forward
+    direction is proved internally in lean/NagataHigman/Proofs/Criterion.lean). Zero custom
+    Lean axioms, zero new mathematical results of this paper assumed, zero native_decide, and
+    zero proof holes in lean/NagataHigman/ or lean/RegistrySolution.lean (excluding the 20
+    open challenge placeholders in lean/RegistryChallenge.lean). Background quoted bounds
+    (d(3)=6, d(4)=10, d(5)<=21, Kuzmin's lower bound), full illustrative worked examples (the
+    three-cycle witness needed for Remark 4.4 is proved internally), and the paper's
+    homogeneous-coordinate and dimension-counting descent proof of Corollary 1.1 (lines
+    166-176) are outside this minimal package.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models: [Claude, Gemini, ChatGPT]
+    tool_setup: "Written with the help of AI: Claude, Gemini and ChatGPT wrote the Lean files."
+fidelity:
+  divergences: >-
+    The Lean footnote in the frozen v2 paper describes an earlier, larger formalization with
+    147 checked statements; this repository contains a separate minimal 20-statement package
+    in which the three packages of cited published results are explicit typed theorem inputs
+    (YoungSystem, AlternatingSplit, and ProcesiFormanekHyp) rather than custom axioms. Lean
+    uses 0-based indices for letters, permutation points, and Young diagram cells. Because
+    nhIndex uses Nat.sInf, every direct upper-bound theorem proves direct T-ideal membership
+    alongside the index bound, and prop_2_1_index takes an additional YoungSystem F (n^2 + 1)
+    to ensure nonemptiness. F0_Ro22 formalizes the Subsection 1.1 equivalence between T-ideal
+    membership and nil-algebra identities in characteristic 0 (the paper's Section 2.1 (F0)
+    equivalences are proved internally in FreeAlgebraLayer.lean). Proposition 2.1 is proved
+    for all n, m >= 1 (strengthening the paper's m >= n), Lemmas 4.1 and 4.2 are proved over
+    arbitrary characteristic-0 fields F (generalizing the paper's C), and lem_4_3_selfconj
+    holds for n >= 2. Theorem B transfers T-ideal membership from C to arbitrary
+    characteristic-0 fields F via BaseChange (C -> Q -> F). Lean proves Corollary 1.1 using
+    base change to AlgebraicClosure F, preservation of conjugation invariance under scalar
+    extension, and linear-algebraic descent for trace polynomials defined over F; it does not
+    reproduce the homogeneous-coordinate and dimension-counting argument of the paper's proof
+    (lines 166-176). Background quoted values and full worked examples are outside this
+    minimal package.
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: "The statements were compared with version 2 of the paper, and the proofs were checked with Lean's kernel and lake comparator."
+alignment:
+  namespace: NagataHigman
+  statements:
+  - source: "Subsection 1.1 (cf. Section 2.1 (F0)): for n, m >= 1 and char-0 field F, x_1...x_m in T(x^n) iff every nil-n non-unital F-algebra (in F's universe) satisfies x_1...x_m = 0"
+    lean: NagataHigman.F0_Ro22
+    module: RegistryChallenge
+    status: proved
+    note: No cited external inputs.
+  - source: "Corollary 1.1 modeling: evaluation of MatPoly F n k on matrix tuples is injective over any char-0 field F"
+    lean: NagataHigman.cor_1_1_polyfun
+    module: RegistryChallenge
+    status: proved
+    note: No cited external inputs.
+  - source: "Lemma 3.1 shape fact: every partition of n^2 fitting in the n x n box has shape (n^n)"
+    lean: NagataHigman.lem_3_1_square
+    module: RegistryChallenge
+    status: proved
+    note: No cited external inputs.
+  - source: "Lemma 4.3 shape fact: for n >= 2, every partition of n^2 - 1 fitting in the n x n box is self-conjugate"
+    lean: NagataHigman.lem_4_3_selfconj
+    module: RegistryChallenge
+    status: proved
+    note: No cited external inputs.
+  - source: "Proposition 2.1 (dimension): for n, m >= 1 (strengthening m >= n) and char-0 field F, dim W_{n,m} + dim(C_{m+1} cap B_n) = m!"
+    lean: NagataHigman.prop_2_1
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit input YoungSystem F (m + 1).
+  - source: "Proposition 2.1 (membership): for n, m >= 1 (strengthening m >= n) and char-0 field F, x_1...x_m in T(x^n) iff C_{m+1} cap B_n = 0"
+    lean: NagataHigman.prop_2_1_iff
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit input YoungSystem F (m + 1).
+  - source: "Proposition 2.1 (index): for n, m >= 1 (strengthening m >= n) and char-0 field F, d(n) <= m iff C_{m+1} cap B_n = 0"
+    lean: NagataHigman.prop_2_1_index
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit inputs YoungSystem F (m + 1) and YoungSystem F (n^2 + 1).
+  - source: "Remark 2.3 (Razmyslov's bound): for n >= 1 and char-0 field F, x_1...x_{n^2} in T(x^n) and d(n) <= n^2"
+    lean: NagataHigman.rem_2_3_razmyslov
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit input YoungSystem F (n^2 + 1).
+  - source: "Lemma 3.1: for n >= 2 and char-0 field F, C_{n^2} cap B_n^{(n^2)} = 0"
+    lean: NagataHigman.lem_3_1
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit input YoungSystem F (n^2).
+  - source: "Theorem A: for every n >= 2 and char-0 field F, x_1...x_{n^2-1} in T(x^n) and d(n) <= n^2 - 1"
+    lean: NagataHigman.thm_A
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit input YoungSystem F (n^2).
+  - source: "Theorem A (algebra form): for n >= 2 and char-0 field F, every nil-n non-unital F-algebra satisfies x_1...x_{n^2-1} = 0"
+    lean: NagataHigman.thm_A_algebra
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit input YoungSystem F (n^2).
+  - source: "Lemma 4.1: for n >= 2, char-0 field F (generalizing C), shape nu in the n x n box of size n^2 - 1, and f in I_nu, f vanishes on permutations with a fixed point iff rho_nu(f) anticommutes with every star operator"
+    lean: NagataHigman.lem_4_1
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit input YoungSystem F (n^2 - 1).
+  - source: "Lemma 4.2: for n >= 2, char-0 field F (generalizing C), and shape nu in the n x n box of size n^2 - 1, the commutant of all star operators on S^nu consists of scalars"
+    lean: NagataHigman.lem_4_2
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit input YoungSystem F (n^2 - 1).
+  - source: "Remark 4.4 / Section 1.2: d(2) = 3 over every field of characteristic 0"
+    lean: NagataHigman.rem_4_4_index
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit inputs YoungSystem F 3 and YoungSystem F 4.
+  - source: "Lemma 4.3: for n >= 3, C_{n^2-1} cap B_n^{(n^2-1)} = 0 over C"
+    lean: NagataHigman.lem_4_3
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit inputs YoungSystem C (n^2 - 1) and AlternatingSplit.
+  - source: "Theorem B: for every n >= 3 and every char-0 field F, x_1...x_{n^2-2} in T(x^n) and d(n) <= n^2 - 2"
+    lean: NagataHigman.thm_B
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit inputs YoungSystem C (n^2 - 1) and AlternatingSplit.
+  - source: "Theorem B (algebra form): for n >= 3 and any char-0 field F, every nil-n non-unital F-algebra satisfies x_1...x_{n^2-2} = 0"
+    lean: NagataHigman.thm_B_algebra
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit inputs YoungSystem C (n^2 - 1) and AlternatingSplit.
+  - source: "Abstract / Section 1.1 consequence: over every char-0 field F, x_1...x_{34} in T(x^6) and d(6) <= 34"
+    lean: NagataHigman.intro_d6
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on explicit inputs YoungSystem C 35 and AlternatingSplit.
+  - source: "Corollary 1.1: for n >= 3, k >= 1, and any char-0 field F, simultaneous-conjugation polynomial invariants of k-tuples of n x n matrices are generated by traces of word length 1 <= r <= n^2 - 2"
+    lean: NagataHigman.cor_1_1
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on YoungSystem C (n^2 - 1), AlternatingSplit, and ProcesiFormanekHyp (AlgebraicClosure F) n k (n^2 - 2).
+  - source: "Corollary 1.1 (functions): polynomial-function form of Corollary 1.1 for n >= 3, k >= 1, and any char-0 field F"
+    lean: NagataHigman.cor_1_1_functions
+    module: RegistryChallenge
+    status: proved
+    note: Conditional on YoungSystem C (n^2 - 1), AlternatingSplit, and ProcesiFormanekHyp (AlgebraicClosure F) n k (n^2 - 2).
